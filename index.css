@@ -1,0 +1,39 @@
+Css
+body{
+           
+    font-family: 'Segoe UI', Tahoma,Geneva,Verdana,sans-serif;
+	backgroung-color: #f4f7f6;
+	display: flex;
+	justify-content: center;
+	padding: 50px;
+	
+	}
+	    padding: 10px 20px;
+		border: none;
+		border-radius:4px;
+		cursor: pointer;
+	} 
+    
+
+    button:hover{
+        background-color:#34495e;
+    }
+     	
+		
+		table{
+		           width:100%;
+				   border-collapse:collapse;
+				   margin-top: 20px;
+	} 
+
+th, td{
+       
+    padding: 12px;
+	border-bottom: 1px solid #eee;
+	}
+	 .hidden {display.none;}
+	 .pass { color: green; font-weight:bold;}
+	 .fail { color: red; font-weight: bold;}
+	  
+	
+	
